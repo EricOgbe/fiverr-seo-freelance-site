@@ -1,4 +1,6 @@
-//<!doctype html>
+
+
+<!doctype html>
 <html lang="en">
 <head>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PKQ6WCDD"></script>
@@ -35,10 +37,18 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:title" content="Make your website easier for search engines to understand">
   <meta property="og:description" content="Practical on-page SEO audit and clear next steps. Explore the service on Fiverr.">
-  <meta property="og:image" content="https://searchclarity.org/profile-photo.jpg">
-
-  <link rel="preload" as="image" href="./profile-photo.jpg" fetchpriority="high">
+  <meta property="og:image" content="https://searchclarity.org/searchclarity-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    #about .about-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:56px}
+    #about .portrait-wrap{width:100%;max-width:720px;margin:0 auto}
+    #about .portrait-frame{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:3/2;padding:0;overflow:hidden;border-radius:20px}
+    #about .portrait-frame img{display:block;width:100%;height:100%;object-fit:contain;transform:none}
+    #about .portrait-caption{position:static;transform:none;width:fit-content;max-width:100%;margin:16px auto 0}
+    @media (max-width:900px){#about .about-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+  </style>
 
   <script type="application/ld+json">
   {
@@ -557,14 +567,19 @@ src="https://www.facebook.com/tr?id=2114424799265466&ev=PageView&noscript=1"
 
         <div class="portrait-wrap">
           <div class="portrait-frame">
-            <img
-              src="./profile-photo.jpg"
-              width="1024"
-              height="1536"
-              alt="Portrait of the SEO service provider wearing a tan jacket and white shirt"
-              loading="lazy"
-              decoding="async"
-            >
+            <picture>
+              <source type="image/webp"
+                srcset="./searchclarity-banner-768.webp 768w, ./searchclarity-banner-1536.webp 1536w"
+                sizes="(max-width: 900px) 100vw, 660px">
+              <img
+                src="./searchclarity-banner.jpg"
+                width="1536"
+                height="1024"
+                alt="SearchClarity banner: a man in a navy blazer pointing to a growth chart beside the words Get Found on Google"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
           </div>
 
           <div class="portrait-caption">
@@ -764,7 +779,6 @@ src="https://www.facebook.com/tr?id=2114424799265466&ev=PageView&noscript=1"
   <script src="script.js" defer></script>
 
 </body>
-</html> //
 
 
 
